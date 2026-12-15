@@ -24,14 +24,16 @@ My approach combines AI-assisted implementation with clearly defined requirement
 
 ## Selected projects
 
+**[Explore my technical portfolio (EN)](https://github.com/kapamawi/aikw-portfolio) · [Zobacz portfolio po polsku (PL)](https://github.com/kapamawi/aikw-portfolio/blob/main/README.pl.md)**
+
 | Project | Technical focus |
 |---|---|
-| [StronaOdZaraz.pl](https://www.stronaodzaraz.pl/) | Web application, cloud infrastructure, software testing |
-| PINGWIN AI | Local multimodal AI and voice interaction |
-| MonitorShot Voice – Magic | Windows automation and speech recognition |
-| ADA | Business data processing and automation |
+| [StronaOdZaraz.pl — case study](https://github.com/kapamawi/aikw-portfolio/tree/main/projects/strona-od-zaraz) · [Live website](https://www.stronaodzaraz.pl/) | Web application, cloud infrastructure, software testing |
+| [PINGWIN AI](https://github.com/kapamawi/aikw-portfolio/tree/main/projects/pingwin-ai) | Local multimodal AI and voice interaction |
+| [MonitorShot Voice – Magic](https://github.com/kapamawi/aikw-portfolio/tree/main/projects/monitor-shot-voice) | Windows automation and speech recognition |
+| [AIKW Data Automation](https://github.com/kapamawi/aikw-portfolio/tree/main/projects/aikw-data-automation) | Business data processing and automation |
 
-Project-specific public documentation and demonstrations will be added following technical and privacy reviews.
+The links lead to concise PL/EN case studies. All four projects remain under development; their product code, internal configurations and commercial know-how are private.
 
 ## How I work
 
